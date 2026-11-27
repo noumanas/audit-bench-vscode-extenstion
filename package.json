@@ -72,7 +72,7 @@
       "properties": {
         "auditbench.apiUrl": {
           "type": "string",
-          "default": "https://audit-bench-backend-git-242355763105.europe-west1.run.app",
+          "default": "https://audit-bench-backend-git-1043712126325.us-central1.run.app",
           "description": "Audit Bench Ai API base URL. Point this at http://localhost:4000 for local backend testing."
         },
         "auditbench.provider": {
